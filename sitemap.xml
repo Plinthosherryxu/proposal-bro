@@ -1,60 +1,404 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url><loc>https://proposalbro.com/</loc><priority>1.0</priority></url>
   <url>
-    <loc>https://plinthosherryxu.github.io/proposal-bro/</loc>
-    <lastmod>2026-06-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
+    <loc>https://proposalbro.com/videos/research-question太宽泛-你的rq可能根本无法研究-硕士论文写作.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://img.youtube.com/vi/oN-nfNGn9k0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Research Question太宽泛？你的RQ可能根本无法研究｜硕士论文写作</video:title>
+      <video:description>你的Research Question是不是像 &#x27;探究社交媒体对社会的影响&#x27; 这样大而空？RQ太宽泛是留学生论文被导师打回最常见的原因。这期视频帮你判断RQ是否具有可操作性，以及如何聚焦到一个可以在8000-15000字内完成的研究问题。
 
+------
+About this channel
+用中文讲透论文写作方法论，帮你写出高质量英文学术论文。
+内容涵盖Research Proposal、Dis</video:description>
+      <video:content_loc>https://www.youtube.com/watch?v=oN-nfNGn9k0</video:content_loc>
+      <video:player_loc>https://www.youtube.com/embed/oN-nfNGn9k0</video:player_loc>
+    </video:video>
+  </url>
   <url>
-    <loc>https://plinthosherryxu.github.io/proposal-bro/research-gap-finder.html</loc>
-    <lastmod>2026-10-31</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
+    <loc>https://proposalbro.com/videos/methodology不要乱选-选错研究方法整篇论文白写-硕士论文.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://img.youtube.com/vi/xlJoGAppZfA/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Methodology不要乱选！选错研究方法整篇论文白写｜硕士论文</video:title>
+      <video:description>问卷、访谈、案例分析...研究方法不是你喜欢哪个就选哪个。Methodology必须和你的Research Question匹配，否则整个研究逻辑都站不住。这期视频讲清楚选方法的底层逻辑，帮你避免最常见的methodology选择错误。
 
+------
+About this channel
+用中文讲透论文写作方法论，帮你写出高质量英文学术论文。
+内容涵盖Research Proposal、Diss</video:description>
+      <video:content_loc>https://www.youtube.com/watch?v=xlJoGAppZfA</video:content_loc>
+      <video:player_loc>https://www.youtube.com/embed/xlJoGAppZfA</video:player_loc>
+    </video:video>
+  </url>
   <url>
-    <loc>https://plinthosherryxu.github.io/proposal-bro/blog/research-proposal-guide.html</loc>
-    <lastmod>2026-06-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
+    <loc>https://proposalbro.com/videos/你的literature-review写成了reading-list-文献综述不是读书报告-论文写作.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://img.youtube.com/vi/5wytzfF-SiM/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>你的Literature Review写成了Reading List？文献综述不是读书报告｜论文写作</video:title>
+      <video:description>Literature Review不是把读过的论文一篇篇总结出来！很多同学的Lit Review本质上是一个Reading List，完全没有批判性分析和文献之间的对话。这期视频讲清楚Literature Review的真正目的，以及如何从&#x27;总结型&#x27;升级为&#x27;分析型&#x27;写作。
 
+------
+About this channel
+用中文讲透论文写作方法论，帮你写出高质量英文学术论文。
+内容涵盖Rese</video:description>
+      <video:content_loc>https://www.youtube.com/watch?v=5wytzfF-SiM</video:content_loc>
+      <video:player_loc>https://www.youtube.com/embed/5wytzfF-SiM</video:player_loc>
+    </video:video>
+  </url>
   <url>
-    <loc>https://plinthosherryxu.github.io/proposal-bro/blog/research-gap-guide.html</loc>
-    <lastmod>2026-06-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
+    <loc>https://proposalbro.com/videos/phd-research-proposal怎么写-ai辅助工具实操演示-博士申请.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://img.youtube.com/vi/AtrEz9VHRvE/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>PhD Research Proposal怎么写？AI辅助工具实操演示｜博士申请</video:title>
+      <video:description>PhD申请最核心的材料就是Research Proposal，但很多人不知道从哪里下手。这期视频用AI辅助工具实操演示，从选题到成稿，完整展示一个PhD Research Proposal的写作流程。工具辅助思考，不是代替思考。
 
+------
+About this channel
+用中文讲透论文写作方法论，帮你写出高质量英文学术论文。
+内容涵盖Research Proposal、Disserta</video:description>
+      <video:content_loc>https://www.youtube.com/watch?v=AtrEz9VHRvE</video:content_loc>
+      <video:player_loc>https://www.youtube.com/embed/AtrEz9VHRvE</video:player_loc>
+    </video:video>
+  </url>
   <url>
-    <loc>https://plinthosherryxu.github.io/proposal-bro/blog/dissertation-topic-guide.html</loc>
-    <lastmod>2026-06-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
+    <loc>https://proposalbro.com/videos/msc-dissertation-proposal怎么写-ai辅助工具实操演示-硕士论文.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://img.youtube.com/vi/QcvI5A8AqVM/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>MSc Dissertation Proposal怎么写？AI辅助工具实操演示｜硕士论文</video:title>
+      <video:description>硕士论文的第一步就是写好Proposal，但很多同学卡在这一步迟迟无法开始。这期视频用AI辅助工具实操演示，从Research Question到Methodology，完整展示一个MSc Dissertation Proposal的写作流程。
 
+------
+About this channel
+用中文讲透论文写作方法论，帮你写出高质量英文学术论文。
+内容涵盖Research Proposal、</video:description>
+      <video:content_loc>https://www.youtube.com/watch?v=QcvI5A8AqVM</video:content_loc>
+      <video:player_loc>https://www.youtube.com/embed/QcvI5A8AqVM</video:player_loc>
+    </video:video>
+  </url>
   <url>
-    <loc>https://plinthosherryxu.github.io/proposal-bro/blog/phd-proposal-guide.html</loc>
-    <lastmod>2026-06-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
+    <loc>https://proposalbro.com/videos/文献综述写成了读书笔记-你缺的是这条逻辑链-literature-review进阶.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://img.youtube.com/vi/9_K-OvhTafk/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>文献综述写成了读书笔记？你缺的是这条逻辑链｜Literature Review进阶</video:title>
+      <video:description>文献综述和读书笔记的本质区别是什么？很多同学读了二三十篇论文，写出来还是&#x27;某某说了什么&#x27;的罗列。这期视频帮你建立文献综述的逻辑链条：从现有研究到研究空白，每一步都有清晰的论证关系。
 
+------
+About this channel
+用中文讲透论文写作方法论，帮你写出高质量英文学术论文。
+内容涵盖Research Proposal、Dissertation、Literature Review、M</video:description>
+      <video:content_loc>https://www.youtube.com/watch?v=9_K-OvhTafk</video:content_loc>
+      <video:player_loc>https://www.youtube.com/embed/9_K-OvhTafk</video:player_loc>
+    </video:video>
+  </url>
   <url>
-    <loc>https://plinthosherryxu.github.io/proposal-bro/blog/literature-review-guide.html</loc>
-    <lastmod>2026-06-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
+    <loc>https://proposalbro.com/videos/导师让你做定量就做了-先看你的rq适不适合-methodology选择.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://img.youtube.com/vi/6X2ASUkj9cY/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>导师让你做定量就做了？先看你的RQ适不适合｜Methodology选择</video:title>
+      <video:description>导师建议做定量研究，你就直接开始发问卷了？不是所有Research Question都适合定量方法，盲目听从可能导致数据收不上来或分析不出结果。这期视频教你如何判断RQ到底适合定量还是定性，以及如何和导师有效沟通方法论选择。
 
+------
+About this channel
+用中文讲透论文写作方法论，帮你写出高质量英文学术论文。
+内容涵盖Research Proposal、Dissertati</video:description>
+      <video:content_loc>https://www.youtube.com/watch?v=6X2ASUkj9cY</video:content_loc>
+      <video:player_loc>https://www.youtube.com/embed/6X2ASUkj9cY</video:player_loc>
+    </video:video>
+  </url>
   <url>
-    <loc>https://plinthosherryxu.github.io/proposal-bro/blog/methodology-guide.html</loc>
-    <lastmod>2026-06-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
+    <loc>https://proposalbro.com/videos/硕士论文选题不需要追热点-选题的正确打开方式-dissertation选题.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://img.youtube.com/vi/I_gp9dES37o/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>硕士论文选题不需要追热点！选题的正确打开方式｜Dissertation选题</video:title>
+      <video:description>ESG、AI、可持续发展...是不是觉得论文选题一定要追热门话题？错。硕士论文选题的核心不是&#x27;热不热&#x27;，而是&#x27;能不能做&#x27;和&#x27;有没有gap&#x27;。这期视频深度分析选题策略，帮你找到既有学术价值又能在deadline前完成的选题。
 
+------
+About this channel
+用中文讲透论文写作方法论，帮你写出高质量英文学术论文。
+内容涵盖Research Proposal、Dissertatio</video:description>
+      <video:content_loc>https://www.youtube.com/watch?v=I_gp9dES37o</video:content_loc>
+      <video:player_loc>https://www.youtube.com/embed/I_gp9dES37o</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://proposalbro.com/videos/systematic-literature-review是什么-和普通文献综述别搞混了-slr详解.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://img.youtube.com/vi/a0Q-fYSnUHY/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Systematic Literature Review是什么？和普通文献综述别搞混了｜SLR详解</video:title>
+      <video:description>Systematic Literature Review和普通Literature Review到底有什么区别？很多同学把SLR当成&#x27;更认真地读论文&#x27;，这完全搞错了。SLR是一种独立的研究方法，有严格的protocol和筛选流程。这期视频讲清楚SLR的本质，帮你判断自己的论文是否需要用SLR。
+
+------
+About this channel
+用中文讲透论文写作方法论，帮你写出高质量英文学术论</video:description>
+      <video:content_loc>https://www.youtube.com/watch?v=a0Q-fYSnUHY</video:content_loc>
+      <video:player_loc>https://www.youtube.com/embed/a0Q-fYSnUHY</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://proposalbro.com/videos/英国大学要推出无ai考核-留学生必须了解的ai政策变化-学术诚信.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://img.youtube.com/vi/H0EL4puqSi8/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>英国大学要推出无AI考核？留学生必须了解的AI政策变化｜学术诚信</video:title>
+      <video:description>英国大学正在讨论推出不依赖AI的考核方式，这对留学生意味着什么？AI写作工具的边界在哪里？这期视频深度分析英国高校AI政策的最新动向，帮你理解什么是合理使用AI，什么会被判定为学术不端。
+
+------
+About this channel
+用中文讲透论文写作方法论，帮你写出高质量英文学术论文。
+内容涵盖Research Proposal、Dissertation、Literature Revie</video:description>
+      <video:content_loc>https://www.youtube.com/watch?v=H0EL4puqSi8</video:content_loc>
+      <video:player_loc>https://www.youtube.com/embed/H0EL4puqSi8</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://proposalbro.com/videos/理论框架怎么用进analysis-别让它成为摆设-论文数据分析.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://img.youtube.com/vi/L8IA6wTLHI8/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>理论框架怎么用进Analysis？别让它成为摆设｜论文数据分析</video:title>
+      <video:description>很多同学在Literature Review里写了理论框架，到了Analysis章节就完全忘了。理论框架不是摆设，它是你分析数据的镜头和工具。这期视频教你如何把理论框架真正融入数据分析，让你的Analysis有深度、有逻辑。
+
+------
+About this channel
+用中文讲透论文写作方法论，帮你写出高质量英文学术论文。
+内容涵盖Research Proposal、Dissertati</video:description>
+      <video:content_loc>https://www.youtube.com/watch?v=L8IA6wTLHI8</video:content_loc>
+      <video:player_loc>https://www.youtube.com/embed/L8IA6wTLHI8</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://proposalbro.com/videos/理论框架不知道怎么选-三步帮你锁定theoretical-framework-论文写作.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://img.youtube.com/vi/ngZxYl8aZ6U/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>理论框架不知道怎么选？三步帮你锁定Theoretical Framework｜论文写作</video:title>
+      <video:description>Porter&#x27;s Five Forces、Stakeholder Theory、TAM...理论框架那么多，到底选哪个？选错理论框架会导致整篇论文分析方向跑偏。这期视频教你三步选定合适的理论框架：从研究问题出发，匹配学科领域，确认分析适用性。
+
+------
+About this channel
+用中文讲透论文写作方法论，帮你写出高质量英文学术论文。
+内容涵盖Research Proposal、D</video:description>
+      <video:content_loc>https://www.youtube.com/watch?v=ngZxYl8aZ6U</video:content_loc>
+      <video:player_loc>https://www.youtube.com/embed/ngZxYl8aZ6U</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://proposalbro.com/videos/discussion不是重复results-90-的人都写错了-论文写作.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://img.youtube.com/vi/Qerc3T7UVoY/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Discussion不是重复Results！90%的人都写错了｜论文写作</video:title>
+      <video:description>Discussion和Results的区别是什么？如果你的Discussion只是把Results换了说法再写一遍，那就写错了。Discussion的核心是解释&#x27;为什么&#x27;和&#x27;意味着什么&#x27;，要和现有文献对话、和理论框架呼应。这期视频帮你搞清楚Discussion到底该写什么。
+
+------
+About this channel
+用中文讲透论文写作方法论，帮你写出高质量英文学术论文。
+内容涵盖Res</video:description>
+      <video:content_loc>https://www.youtube.com/watch?v=Qerc3T7UVoY</video:content_loc>
+      <video:player_loc>https://www.youtube.com/embed/Qerc3T7UVoY</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://proposalbro.com/videos/读了三十篇论文还找不到gap-你的阅读方法可能错了-research-gap.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://img.youtube.com/vi/r9VOeKvHKu0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>读了三十篇论文还找不到Gap？你的阅读方法可能错了｜Research Gap</video:title>
+      <video:description>读了几十篇论文还是找不到Research Gap？问题可能不是读得不够多，而是阅读方法不对。这期视频教你如何带着&#x27;找gap的眼睛&#x27;去读文献，从文献的limitations、future research、以及矛盾之处快速定位研究空白。
+
+------
+About this channel
+用中文讲透论文写作方法论，帮你写出高质量英文学术论文。
+内容涵盖Research Proposal、Disse</video:description>
+      <video:content_loc>https://www.youtube.com/watch?v=r9VOeKvHKu0</video:content_loc>
+      <video:player_loc>https://www.youtube.com/embed/r9VOeKvHKu0</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://proposalbro.com/videos/数据分析结果怎么呈现-表格-图表-文字的正确搭配-论文findings.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://img.youtube.com/vi/_ZfZxqyFfPo/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>数据分析结果怎么呈现？表格、图表、文字的正确搭配｜论文Findings</video:title>
+      <video:description>数据分析做完了，结果怎么写进论文？全用表格还是全用文字？这期视频教你如何根据数据类型选择合适的呈现方式，让Findings章节清晰、专业、有说服力。表格、图表和文字描述各有用途，搭配得当是关键。
+
+------
+About this channel
+用中文讲透论文写作方法论，帮你写出高质量英文学术论文。
+内容涵盖Research Proposal、Dissertation、Literature R</video:description>
+      <video:content_loc>https://www.youtube.com/watch?v=_ZfZxqyFfPo</video:content_loc>
+      <video:player_loc>https://www.youtube.com/embed/_ZfZxqyFfPo</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://proposalbro.com/videos/research-gap其实分五种-找到你的论文属于哪一种-选题定位.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://img.youtube.com/vi/hkRojmJRUUU/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Research Gap其实分五种！找到你的论文属于哪一种｜选题定位</video:title>
+      <video:description>Research Gap不只是&#x27;前人没研究过&#x27;这一种。学术研究中的Gap至少可以分为五种类型，理解这五种分类能帮你更精准地定位研究价值。这期视频逐一讲解五种Research Gap，帮你快速找到属于你的那个空白。
+
+------
+About this channel
+用中文讲透论文写作方法论，帮你写出高质量英文学术论文。
+内容涵盖Research Proposal、Dissertation、Lit</video:description>
+      <video:content_loc>https://www.youtube.com/watch?v=hkRojmJRUUU</video:content_loc>
+      <video:player_loc>https://www.youtube.com/embed/hkRojmJRUUU</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://proposalbro.com/videos/research-proposal的六个核心部分拆解-手把手教你写研究计划.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://img.youtube.com/vi/tCHHJqEP_E0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Research Proposal的六个核心部分拆解｜手把手教你写研究计划</video:title>
+      <video:description>Research Proposal到底包含哪些部分？每个部分写什么？这期视频把Research Proposal拆解成六个核心模块，逐一讲解写作要点和评分标准。无论你是写硕士论文Proposal还是PhD申请的Research Proposal，这个框架都适用。
+
+------
+About this channel
+用中文讲透论文写作方法论，帮你写出高质量英文学术论文。
+内容涵盖Research </video:description>
+      <video:content_loc>https://www.youtube.com/watch?v=tCHHJqEP_E0</video:content_loc>
+      <video:player_loc>https://www.youtube.com/embed/tCHHJqEP_E0</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://proposalbro.com/videos/什么是research-gap-一个视频讲透研究空白的本质-论文入门必看.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://img.youtube.com/vi/tio1le4YAJs/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>什么是Research Gap？一个视频讲透研究空白的本质｜论文入门必看</video:title>
+      <video:description>Research Gap到底是什么？为什么导师总让你&#x27;找到你的gap&#x27;？这期视频用最通俗的方式解释Research Gap的本质含义，以及它在整篇论文中的核心作用。理解了Gap，你才能理解为什么你的论文值得写。
+
+------
+About this channel
+用中文讲透论文写作方法论，帮你写出高质量英文学术论文。
+内容涵盖Research Proposal、Dissertation、Lite</video:description>
+      <video:content_loc>https://www.youtube.com/watch?v=tio1le4YAJs</video:content_loc>
+      <video:player_loc>https://www.youtube.com/embed/tio1le4YAJs</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://proposalbro.com/videos/冷门research-gap能不能做-偏门选题的风险和机会-论文选题策略.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://img.youtube.com/vi/43GwelYL2Mk/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>冷门Research Gap能不能做？偏门选题的风险和机会｜论文选题策略</video:title>
+      <video:description>找到了一个很少有人研究的冷门Gap，到底能不能做？冷门选题听起来有创新性，但也有数据难找、文献不足、导师不熟悉等风险。这期视频帮你权衡冷门Gap的利弊，教你判断偏门选题是否值得投入。
+
+------
+About this channel
+用中文讲透论文写作方法论，帮你写出高质量英文学术论文。
+内容涵盖Research Proposal、Dissertation、Literature Review、</video:description>
+      <video:content_loc>https://www.youtube.com/watch?v=43GwelYL2Mk</video:content_loc>
+      <video:player_loc>https://www.youtube.com/embed/43GwelYL2Mk</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://proposalbro.com/videos/proposal被导师打回怎么办-常见原因和修改策略-论文proposal.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://img.youtube.com/vi/NHa_bI6AzVM/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Proposal被导师打回怎么办？常见原因和修改策略｜论文Proposal</video:title>
+      <video:description>Proposal提交后被导师打回，不要慌。这期视频分析Proposal被打回最常见的几个原因：Research Question不清晰、Gap站不住脚、Methodology不匹配...然后教你针对性修改策略，帮你二次提交顺利通过。
+
+------
+About this channel
+用中文讲透论文写作方法论，帮你写出高质量英文学术论文。
+内容涵盖Research Proposal、Disser</video:description>
+      <video:content_loc>https://www.youtube.com/watch?v=NHa_bI6AzVM</video:content_loc>
+      <video:player_loc>https://www.youtube.com/embed/NHa_bI6AzVM</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://proposalbro.com/videos/导师说你题目太大-五步缩小法帮你聚焦研究范围-research-question.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://img.youtube.com/vi/fWjB930jLo0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>导师说你题目太大？五步缩小法帮你聚焦研究范围｜Research Question</video:title>
+      <video:description>&#x27;你的题目太大了&#x27;是导师最常给的反馈。怎么缩小？这期视频给你一个五步框架：从宽泛话题到精准Research Question，每一步都有具体操作方法和实例，帮你把大而空的题目变成可研究、可回答的问题。
+
+------
+About this channel
+用中文讲透论文写作方法论，帮你写出高质量英文学术论文。
+内容涵盖Research Proposal、Dissertation、Literatur</video:description>
+      <video:content_loc>https://www.youtube.com/watch?v=fWjB930jLo0</video:content_loc>
+      <video:player_loc>https://www.youtube.com/embed/fWjB930jLo0</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://proposalbro.com/videos/套磁邮件怎么写-phd申请必备的邮件模板和技巧-博士申请.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://img.youtube.com/vi/bianE3vbBL8/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>套磁邮件怎么写？PhD申请必备的邮件模板和技巧｜博士申请</video:title>
+      <video:description>PhD申请中，套磁邮件是关键的第一步。写得好可以直接拿到面试机会，写得差直接石沉大海。这期视频讲解套磁邮件的结构、常见错误，以及如何让教授愿意回复你。附带实用邮件框架。
+
+------
+About this channel
+用中文讲透论文写作方法论，帮你写出高质量英文学术论文。
+内容涵盖Research Proposal、Dissertation、Literature Review、Methodo</video:description>
+      <video:content_loc>https://www.youtube.com/watch?v=bianE3vbBL8</video:content_loc>
+      <video:player_loc>https://www.youtube.com/embed/bianE3vbBL8</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://proposalbro.com/videos/proposal被打回来怎么办-导师反馈后的修改策略-论文lab.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://img.youtube.com/vi/VTOSF6ftTGg/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Proposal被打回来怎么办？导师反馈后的修改策略 | 论文Lab</video:title>
+      <video:description>Proposal被导师打回来了？别慌。这期视频教你如何系统地分析导师的反馈，找到修改方向，把一份被拒的proposal改成能通过的版本。
+很多同学收到导师的修改意见后不知道从哪下手，改了几轮还是不对。问题往往不是写作能力，而是没有读懂导师真正在意的点。
+本期内容：
+- 如何分类导师的反馈（结构性问题 vs 细节问题）
+- 修改的优先级：先改什么，后改什么
+- 常见的&quot;改了但没改到点上&quot;的误区
+- </video:description>
+      <video:content_loc>https://www.youtube.com/watch?v=VTOSF6ftTGg</video:content_loc>
+      <video:player_loc>https://www.youtube.com/embed/VTOSF6ftTGg</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://proposalbro.com/videos/导师说-be-more-critical-到底是什么意思-论文lab.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://img.youtube.com/vi/6i1cS7RjL1E/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>导师说&quot;Be More Critical&quot;到底是什么意思？| 论文Lab</video:title>
+      <video:description>导师反馈里最常见但最让人困惑的一句话：&quot;Be more critical.&quot; 这期视频帮你拆解这句话的真正含义，以及具体怎么做。
+Critical不是&quot;批评&quot;，也不是&quot;找茬&quot;。在学术写作中，critical thinking是一种分析和评价的能力，导师希望你展示的是独立判断，而不是简单总结别人说了什么。
+本期内容：
+- &quot;Be more critical&quot;的三层含义
+- Critical writ</video:description>
+      <video:content_loc>https://www.youtube.com/watch?v=6i1cS7RjL1E</video:content_loc>
+      <video:player_loc>https://www.youtube.com/embed/6i1cS7RjL1E</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://proposalbro.com/videos/五步收窄研究题目-一个完整的例子-论文lab.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://img.youtube.com/vi/fpIkoZ_byEc/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>五步收窄研究题目：一个完整的例子 | 论文Lab</video:title>
+      <video:description>研究题目太大太泛是dissertation proposal最常被打回的原因之一。这期视频用一个完整的例子，手把手带你走一遍从宽泛话题到精准研究问题的五个步骤。
+很多同学选题时觉得题目越大越好写，其实恰恰相反。一个收窄到位的研究问题才能让你的methodology有的放矢，数据收集有方向，分析有深度。
+本期内容：
+- 第一步：从兴趣领域到具体话题
+- 第二步：初步文献检索，找到研究缺口
+- 第三步</video:description>
+      <video:content_loc>https://www.youtube.com/watch?v=fpIkoZ_byEc</video:content_loc>
+      <video:player_loc>https://www.youtube.com/embed/fpIkoZ_byEc</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://proposalbro.com/videos/读懂导师的反馈-论文指导中的潜台词-论文lab.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://img.youtube.com/vi/6PuuBx5EMDk/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>读懂导师的反馈：论文指导中的潜台词 | 论文Lab</video:title>
+      <video:description>导师的反馈经常让人一头雾水？&quot;这里需要加强&quot;、&quot;逻辑不太清楚&quot;、&quot;再想想&quot;——这些话到底是什么意思？这期视频帮你破解导师反馈中的潜台词。
+导师给反馈的方式因人而异，有的直接，有的委婉，有的只给方向不给答案。学会读懂反馈是研究生阶段最重要的技能之一，直接影响你的修改效率和最终成绩。
+本期内容：
+- 导师反馈的常见类型：方向性 vs 具体性
+- 如何区分&quot;必须改&quot;和&quot;建议改&quot;
+- 委婉反馈的解读技巧
+</video:description>
+      <video:content_loc>https://www.youtube.com/watch?v=6PuuBx5EMDk</video:content_loc>
+      <video:player_loc>https://www.youtube.com/embed/6PuuBx5EMDk</video:player_loc>
+    </video:video>
+  </url>
+  <url><loc>https://proposalbro.com/playlists/research-question与选题.html</loc><priority>0.7</priority></url>
+  <url><loc>https://proposalbro.com/playlists/methodology方法论.html</loc><priority>0.7</priority></url>
+  <url><loc>https://proposalbro.com/playlists/literature-review文献综述.html</loc><priority>0.7</priority></url>
+  <url><loc>https://proposalbro.com/playlists/research-proposal写作.html</loc><priority>0.7</priority></url>
+  <url><loc>https://proposalbro.com/playlists/学术热点与趋势.html</loc><priority>0.7</priority></url>
+  <url><loc>https://proposalbro.com/playlists/理论框架.html</loc><priority>0.7</priority></url>
+  <url><loc>https://proposalbro.com/playlists/论文各章节写作.html</loc><priority>0.7</priority></url>
+  <url><loc>https://proposalbro.com/playlists/research-gap研究空白.html</loc><priority>0.7</priority></url>
+  <url><loc>https://proposalbro.com/playlists/phd申请.html</loc><priority>0.7</priority></url>
 </urlset>
