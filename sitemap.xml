@@ -393,6 +393,23 @@ Critical不是&quot;批评&quot;，也不是&quot;找茬&quot;。在学术写作
       <video:player_loc>https://www.youtube.com/embed/6PuuBx5EMDk</video:player_loc>
     </video:video>
   </url>
+  <url>
+    <loc>https://proposalbro.com/videos/%E5%AF%BC%E5%B8%88%E7%9A%845%E5%8F%A5%E6%BD%9C%E5%8F%B0%E8%AF%8D-%E4%BD%A0%E7%9C%9F%E7%9A%84%E5%90%AC%E6%87%82%E4%BA%86%E5%90%97-%E7%95%99%E5%AD%A6%E7%94%9F%E8%AE%BA%E6%96%87%E5%8F%8D%E9%A6%88.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://img.youtube.com/vi/vBZ0KR0jyQk/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>导师的5句潜台词，你真的听懂了吗？｜留学生论文反馈</video:title>
+      <video:description>收到导师反馈满屏红字，反复看了三遍还是不知道要改什么？
+这期视频帮你翻译导师最常说的5句话：
+① You need more evidence - 不是让你多加文献
+② This is too descriptive - 不是嫌你写太多
+③ Your research is not focused enough - 不是让你换题
+④ You need to be more critical - 不是让你批评别人
+⑤ This needs more work - 也不是让你推倒重来
+</video:description>
+      <video:content_loc>https://www.youtube.com/watch?v=vBZ0KR0jyQk</video:content_loc>
+      <video:player_loc>https://www.youtube.com/embed/vBZ0KR0jyQk</video:player_loc>
+    </video:video>
+  </url>
   <url><loc>https://proposalbro.com/playlists/research-question%E4%B8%8E%E9%80%89%E9%A2%98.html</loc><priority>0.7</priority></url>
   <url><loc>https://proposalbro.com/playlists/methodology%E6%96%B9%E6%B3%95%E8%AE%BA.html</loc><priority>0.7</priority></url>
   <url><loc>https://proposalbro.com/playlists/literature-review%E6%96%87%E7%8C%AE%E7%BB%BC%E8%BF%B0.html</loc><priority>0.7</priority></url>
