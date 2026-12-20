@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Proposal 选题太大怎么办？三个方法从"太宽泛"到"可操作"（附自查清单）| 论文搭子来了</title>
+<meta name="description" content="80%的学生第一版 Proposal 都被导师说"题目太大"。本文教你三个具体方法缩小选题：关键词层级法、Limitations 反推法、文献交叉法，附自查清单。适用于英国、澳洲硕士 Dissertation 和博士申请。">
+<meta name="keywords" content="Proposal 选题太大, dissertation topic too broad, 缩小选题, 硕士论文选题, research question, 留学论文, 开题报告, 选题方法, narrow research topic">
+<link rel="alternate" hreflang="zh-CN" href="https://plinthosherryxu.github.io/proposal-bro/blog/narrow-proposal-topic-guide.html" />
+<link rel="canonical" href="https://plinthosherryxu.github.io/proposal-bro/blog/narrow-proposal-topic-guide.html" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&family=Noto+Sans+SC:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg: #0e1117;
+    --bg2: #151b27;
+    --bg3: #1c2333;
+    --border: rgba(255,255,255,0.08);
+    --border-hover: rgba(255,255,255,0.16);
+    --text: #e2e4e9;
+    --text-muted: #8891a8;
+    --text-dim: #4f5870;
+    --accent: #7eb8f7;
+    --accent-dim: rgba(126,184,247,0.10);
+    --accent-border: rgba(126,184,247,0.25);
+    --gold: #c9a96e;
+    --gold-dim: rgba(201,169,110,0.08);
+    --red: #e85d5d;
+    --green: #5dcc8b;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Noto Sans SC', 'DM Sans', sans-serif;
+    font-weight: 300;
+    line-height: 1.85;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* NAV */
+  nav {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(14,17,23,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    padding: 0 2rem;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 56px;
+  }
+
+  .nav-logo {
+    font-family: 'DM Serif Display', serif;
+    font-size: 16px; color: var(--text);
+    text-decoration: none;
+  }
+
+  .nav-links { display: flex; gap: 1.5rem; list-style: none; }
+
+  .nav-links a {
+    color: var(--text-muted); text-decoration: none;
+    font-size: 13px; font-weight: 400; transition: color 0.2s;
+  }
+
+  .nav-links a:hover { color: var(--text); }
+
+  .nav-cta {
+    background: var(--accent); color: #071224 !important;
+    padding: 6px 16px; border-radius: 6px;
+    font-weight: 500 !important; font-size: 12px !important;
+  }
+
+  /* ARTICLE */
+  article {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 4rem 1.5rem 5rem;
+  }
+
+  .article-label {
+    font-size: 11px; font-weight: 500;
+    letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--accent); margin-bottom: 1.25rem;
+    display: flex; align-items: center; gap: 8px;
+  }
+
+  .article-label::before {
+    content: ''; display: inline-block;
+    width: 16px; height: 1px; background: var(--accent);
+  }
+
+  article h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+    line-height: 1.2; color: var(--text);
+    margin-bottom: 1rem; letter-spacing: -0.01em;
+  }
+
+  .article-meta {
+    font-size: 13px; color: var(--text-dim);
+    margin-bottom: 2.5rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--border);
+  }
+
+  article h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.4rem; color: var(--text);
+    margin: 3rem 0 1rem; line-height: 1.3;
+  }
+
+  article h3 {
+    font-size: 1.05rem; font-weight: 500;
+    color: var(--text); margin: 2rem 0 0.75rem;
+  }
+
+  article p {
+    color: var(--text-muted); margin-bottom: 1.25rem;
+    font-size: 15px;
+  }
+
+  article strong { color: var(--text); font-weight: 500; }
+
+  article ul, article ol {
+    color: var(--text-muted);
+    font-size: 15px;
+    margin-bottom: 1.25rem;
+    padding-left: 1.5rem;
+  }
+
+  article li {
+    margin-bottom: 0.5rem;
+  }
+
+  /* VIDEO EMBED */
+  .video-container {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%;
+    margin: 2rem 0;
+    border-radius: 10px;
+    overflow: hidden;
+    background: var(--bg2);
+    border: 1px solid var(--border);
+  }
+
+  .video-container iframe {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    border: none;
+  }
+
+  .video-caption {
+    font-size: 13px;
+    color: var(--text-dim);
+    text-align: center;
+    margin-top: -1rem;
+    margin-bottom: 2rem;
+  }
+
+  /* CALLOUT BOXES */
+  .callout {
+    background: var(--bg2);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    padding: 1.25rem 1.5rem;
+    margin: 1.5rem 0;
+  }
+
+  .callout p { margin-bottom: 0.5rem; }
+  .callout p:last-child { margin-bottom: 0; }
+
+  .callout-warn {
+    border-left-color: var(--gold);
+  }
+
+  .callout-red {
+    border-left-color: var(--red);
+  }
+
+  /* STEP CARDS */
+  .step-card {
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem;
+    margin: 1.25rem 0;
+  }
+
+  .step-card-head {
+    display: flex; align-items: center; gap: 12px;
+    margin-bottom: 0.75rem;
+  }
+
+  .step-badge {
+    background: var(--accent-dim);
+    border: 1px solid var(--accent-border);
+    color: var(--accent);
+    font-size: 12px; font-weight: 500;
+    width: 28px; height: 28px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .step-card-head h3 {
+    margin: 0; font-size: 15px;
+  }
+
+  .step-card p {
+    font-size: 14px; margin-bottom: 0.5rem;
+  }
+
+  .step-card p:last-child { margin-bottom: 0; }
+
+  /* COMPARE TABLE */
+  .compare {
+    width: 100%; border-collapse: collapse;
+    margin: 1.5rem 0; font-size: 14px;
+  }
+
+  .compare th {
+    text-align: left; font-weight: 500;
+    color: var(--text); padding: 10px 14px;
+    border-bottom: 1px solid var(--border);
+    background: var(--bg2);
+  }
+
+  .compare td {
+    padding: 10px 14px; color: var(--text-muted);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .compare tr:last-child td { border-bottom: none; }
+
+  /* CHECKLIST */
+  .checklist {
+    background: var(--bg2);
+    border: 1px solid var(--accent-border);
+    border-radius: 10px;
+    padding: 1.5rem;
+    margin: 1.5rem 0;
+  }
+
+  .checklist h3 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.1rem;
+    color: var(--text);
+    margin: 0 0 1rem 0;
+  }
+
+  .checklist-item {
+    display: flex; gap: 10px; align-items: flex-start;
+    margin-bottom: 0.75rem;
+    font-size: 14px; color: var(--text-muted);
+  }
+
+  .checklist-item:last-child { margin-bottom: 0; }
+
+  .check-icon {
+    color: var(--accent);
+    font-size: 16px;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  /* CTA BOX */
+  .cta-box {
+    background: var(--bg3);
+    border: 1px solid var(--accent-border);
+    border-radius: 12px;
+    padding: 2rem;
+    text-align: center;
+    margin: 3rem 0;
+  }
+
+  .cta-box h3 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.3rem; margin-bottom: 0.5rem;
+    color: var(--text);
+  }
+
+  .cta-box p {
+    font-size: 14px; color: var(--text-muted);
+    margin-bottom: 1.25rem;
+  }
+
+  .btn-primary {
+    background: var(--accent); color: #071224;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px; font-weight: 500;
+    padding: 11px 24px; border-radius: 7px;
+    border: none; cursor: pointer;
+    text-decoration: none; display: inline-block;
+    transition: opacity 0.2s;
+  }
+
+  .btn-primary:hover { opacity: 0.88; }
+
+  /* FAQ */
+  .faq-item {
+    border-top: 1px solid var(--border);
+    padding: 1.25rem 0;
+  }
+
+  .faq-item:last-child { border-bottom: 1px solid var(--border); }
+
+  .faq-q {
+    font-size: 15px; font-weight: 500;
+    color: var(--text); margin-bottom: 0.5rem;
+  }
+
+  .faq-a {
+    font-size: 14px; color: var(--text-muted); line-height: 1.7;
+  }
+
+  /* RELATED */
+  .related-links {
+    margin: 2rem 0; display: flex;
+    flex-direction: column; gap: 8px;
+  }
+
+  .related-links a {
+    color: var(--accent); text-decoration: none;
+    font-size: 14px; transition: opacity 0.2s;
+  }
+
+  .related-links a:hover { opacity: 0.75; }
+
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 2rem; text-align: center;
+    font-size: 12px; color: var(--text-dim);
+  }
+
+  @media (max-width: 600px) {
+    nav { padding: 0 1rem; }
+    .nav-links { display: none; }
+    article { padding: 3rem 1.25rem 4rem; }
+  }
+</style>
+
+<!-- Structured Data for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Proposal 选题太大怎么办？三个方法从"太宽泛"到"可操作"",
+  "description": "80%的学生第一版 Proposal 都被导师说"题目太大"。教你三个具体方法缩小选题，附自查清单。",
+  "author": { "@type": "Organization", "name": "论文搭子来了" },
+  "datePublished": "2026-12-20",
+  "dateModified": "2026-12-20",
+  "video": {
+    "@type": "VideoObject",
+    "name": "80%的学生第一版 Proposal 都有同一个问题",
+    "description": "导师说你的选题太大？本视频教你三个具体方法，把"太宽泛"的 Proposal 题目缩小到可操作的 Research Question。",
+    "thumbnailUrl": "https://img.youtube.com/vi/jIPame6Evbo/maxresdefault.jpg",
+    "uploadDate": "2026-12-20",
+    "contentUrl": "https://www.youtube.com/watch?v=jIPame6Evbo",
+    "embedUrl": "https://www.youtube.com/embed/jIPame6Evbo"
+  }
+}
+</script>
+
+<!-- FAQ Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "导师说 Proposal 选题太大，具体是什么意思？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "通常意味着你的研究范围太广，无法在一篇论文中完成。例如"研究ESG对房地产的影响"涵盖了太多变量、地区和时间段。导师希望你把题目缩小到一个具体的、可操作的研究问题。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "缩小选题会不会让我的 Proposal 显得不够有深度？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "恰恰相反。越聚焦的选题越容易做出深度。导师最怕的是"什么都想研究但什么都说不清楚"。一个小而精的选题远比一个大而空的选题更容易通过。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "三个缩小选题的方法可以同时使用吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可以，而且建议组合使用。关键词层级法帮你理解领域结构，Limitations反推法帮你找到前人留下的具体空间，文献交叉法帮你发现创新角度。三者结合能帮你找到既聚焦又有价值的选题。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "选题缩小之后，怎么判断是不是缩得太小了？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "用自查清单检验：你的题目能否用一句话说清楚？能找到足够的文献支撑吗（至少15-20篇）？数据是否可获取？如果文献太少或数据拿不到，说明可能缩得过窄，需要适当扩展。"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <a href="../index.html" class="nav-logo">论文搭子来了</a>
+  <ul class="nav-links">
+    <li><a href="../index.html#how">如何使用</a></li>
+    <li><a href="../index.html#pricing">定价</a></li>
+    <li><a href="../index.html#chat" class="nav-cta">免费试用</a></li>
+  </ul>
+</nav>
+
+<article>
+
+<div class="article-label">视频讲解 + 完整指南</div>
+
+<h1>Proposal 选题太大怎么办？<br>三个方法帮你从"太宽泛"到"可操作"</h1>
+
+<div class="article-meta">2026年12月更新 · 适用于英国、澳洲硕士 Dissertation 及博士申请 · 视频 + 阅读 10 分钟</div>
+
+<!-- VIDEO EMBED -->
+
+<div class="video-container">
+  <iframe
+    src="https://www.youtube.com/embed/jIPame6Evbo"
+    title="80%的学生第一版 Proposal 都有同一个问题"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen
+    loading="lazy">
+  </iframe>
+</div>
+<p class="video-caption">视频版：完整讲解三个缩小选题的方法 + 自查清单</p>
+
+<!-- HOOK -->
+
+<p>"导师说你的选题太大了，回去改改。"</p>
+
+<p>如果你刚收到这句反馈，不用慌。这不是你的 Proposal 写得不好，而是你还没找到正确的"焦距"。<strong>80% 以上的学生第一版 Proposal 都会被导师指出同一个问题：题目太大。</strong></p>
+
+<p>"研究 ESG 对房地产的影响"、"分析社交媒体对消费者行为的作用"、"探讨 AI 在教育中的应用"。这些选题有一个共同点：它们不是一篇论文能回答的问题，而是一整个研究领域。</p>
+
+<p>好消息是，"太大"并不意味着方向错了。你只需要把它缩到一个合适的尺寸。这篇文章教你三个具体的方法，外加一个自查清单，帮你把"导师说太大"变成"导师说可以做"。</p>
+
+<!-- SECTION 1: WHY TOO BROAD -->
+
+<h2>一、为什么你的选题会"太大"？</h2>
+
+<p>大部分学生的选题过大，不是因为想法不好，而是因为<strong>直接把"感兴趣的领域"当成了"研究题目"</strong>。</p>
+
+<p>"可持续发展"是一个领域，不是一个题目。"房地产投资"是一个方向，不是一个可以回答的问题。</p>
+
+<p>一个可操作的 Research Question 需要具备三个特征：</p>
+
+<div class="callout">
+<p><strong>具体：</strong>谁？在哪？什么时间段？哪个变量？</p>
+<p><strong>可回答：</strong>在你的时间和资源范围内能完成。</p>
+<p><strong>有边界：</strong>别人读完你的题目，能清楚知道你不打算研究什么。</p>
+</div>
+
+<p>如果你的题目不具备这三个特征，导师一眼就能看出"太大"。接下来介绍三个具体方法，帮你从宽泛走向聚焦。</p>
+
+<!-- SECTION 2: THREE METHODS -->
+
+<h2>二、三个缩小选题的具体方法</h2>
+
+<!-- Method 1 -->
+<div class="step-card">
+<div class="step-card-head">
+<div class="step-badge">1</div>
+<h3>关键词层级法：从文献标题里找"缩小路径"</h3>
+</div>
+<p>打开 Google Scholar 或 Scopus，搜索你感兴趣的大方向，然后观察搜索结果中论文标题的关键词层级。</p>
+<p>你会发现一个规律：<strong>标题里的关键词从左到右、从上到下，越来越具体</strong>。第一层是大领域（如 sustainable real estate），第二层加了限定条件（如 ESG disclosure in UK REITs），第三层进一步聚焦到具体问题（如 the impact of TCFD-aligned reporting on cost of debt for UK-listed REITs post-2022）。</p>
+<p>你的选题应该在第二层到第三层之间。如果你还在第一层，说明还需要往下走两步。</p>
+</div>
+
+<!-- Method 2 -->
+<div class="step-card">
+<div class="step-card-head">
+<div class="step-badge">2</div>
+<h3>Limitations 反推法：从别人的"没做到"里找你的选题</h3>
+</div>
+<p>每篇学术论文的末尾都有一个 Limitations 部分，作者会坦诚地说明自己的研究有哪些局限。<strong>这些局限性就是你的选题金矿。</strong></p>
+<p>具体操作：找到你感兴趣方向的 5-8 篇高引论文，直接翻到 Limitations 部分。作者通常会说："本研究只考察了 A 国，未来可以研究 B 国""本研究使用了横截面数据，面板数据可以提供更稳健的结论""本研究未能控制 X 变量"。</p>
+<p>这些作者自己说"没做到"的事情，就是经过学术认证的 Research Gap。你把它变成 Research Question，导师一看就知道这个选题有依据。</p>
+</div>
+
+<!-- Method 3 -->
+<div class="step-card">
+<div class="step-card-head">
+<div class="step-badge">3</div>
+<h3>文献交叉法：把两个领域的文献"碰撞"出新题目</h3>
+</div>
+<p>有时候缩小选题最好的方式不是"减法"，而是"乘法"。<strong>把两个本来不太相关的文献流交叉在一起，往往能发现别人还没做过的选题。</strong></p>
+<p>举例：你对"行为金融学"感兴趣，也对"房地产投资"有些了解。这两个领域各自有大量文献，但把它们交叉起来（投资者行为偏差如何影响房地产定价），你会发现这个交叉点的文献量迅速减少。这就意味着你找到了一个更聚焦、更有创新价值的选题方向。</p>
+<p>操作方法：列出你感兴趣的两个关键词各自的核心文献，看看是否有论文同时出现在两个列表中。如果很少，说明这个交叉点值得研究。</p>
+</div>
+
+<div class="callout callout-warn">
+<p><strong>重要提醒：</strong>三个方法可以单独使用，也可以组合使用。实际操作中，很多好选题是"文献交叉法找到方向 + Limitations 反推法确认 Gap + 关键词层级法检验颗粒度"的组合结果。</p>
+</div>
+
+<!-- SECTION 3: EXAMPLES -->
+
+<h2>三、实例演示：从"太大"到"刚好"</h2>
+
+<table class="compare">
+<tr><th>太大的选题</th><th>缩小后的选题</th><th>用了什么方法</th></tr>
+<tr><td>ESG 对房地产的影响</td><td>TCFD 气候披露对英国上市 REIT 融资成本的影响（2022-2025）</td><td>关键词层级 + 限定条件</td></tr>
+<tr><td>社交媒体与消费者行为</td><td>TikTok 短视频内容风格对 Z 世代跨境购物意愿的影响</td><td>关键词层级 + 文献交叉</td></tr>
+<tr><td>AI 在教育中的应用</td><td>ChatGPT 辅助学术写作对英国硕士生批判性思维能力的影响</td><td>Limitations 反推 + 时间限定</td></tr>
+<tr><td>可持续投资</td><td>投资者情绪如何调节 ESG 评分与欧洲房地产基金回报的关系</td><td>文献交叉（行为金融 x ESG）</td></tr>
+</table>
+
+<p>注意缩小后的选题有几个共同特征：<strong>有明确的变量关系、有地理和时间限定、有清晰的研究对象</strong>。这正是导师希望看到的"可操作"的选题。</p>
+
+<!-- SECTION 4: SELF-CHECK -->
+
+<h2>四、自查清单：你的选题够聚焦了吗？</h2>
+
+<p>用以下五个问题检验你的选题。如果不能全部回答"是"，说明还需要继续缩小。</p>
+
+<div class="checklist">
+<h3>选题聚焦度自查</h3>
+<div class="checklist-item">
+  <span class="check-icon">&#9744;</span>
+  <span><strong>一句话原则：</strong>你能用一句话（不超过25个英文词）把你的 Research Question 说清楚吗？如果需要加"以及""同时""还有"来解释，说明题目还是太大。</span>
+</div>
+<div class="checklist-item">
+  <span class="check-icon">&#9744;</span>
+  <span><strong>变量可数：</strong>你的研究涉及的核心变量不超过 2-3 个吗？硕士论文最好控制在"一个自变量 + 一个因变量 + 1-2 个控制变量"。</span>
+</div>
+<div class="checklist-item">
+  <span class="check-icon">&#9744;</span>
+  <span><strong>文献可控：</strong>你的 Literature Review 能在 20-30 篇核心文献内覆盖主要争论吗？如果需要读 100 篇才能说清楚，题目太大了。</span>
+</div>
+<div class="checklist-item">
+  <span class="check-icon">&#9744;</span>
+  <span><strong>数据可得：</strong>你需要的数据你能拿到吗？如果数据需要跨国对比、十年跨度、或者访谈 50 个以上的人，硕士阶段几乎不可能完成。</span>
+</div>
+<div class="checklist-item">
+  <span class="check-icon">&#9744;</span>
+  <span><strong>排除清晰：</strong>你能明确说出"本研究不包括什么"吗？如果你无法划定边界，说明边界还不够清晰。</span>
+</div>
+</div>
+
+<div class="callout callout-red">
+<p><strong>反面信号：</strong>如果你写 Proposal 时发现自己不断地加"以及""此外""同时还"，这通常意味着你在把几个不同的研究问题硬塞进一篇论文里。每多一个"以及"，你的论文就难控制一分。</p>
+</div>
+
+<!-- SECTION 5: COMMON MISTAKES -->
+
+<h2>五、缩小选题时最常犯的两个错误</h2>
+
+<h3>错误一：只缩范围，不缩问题</h3>
+
+<p>"研究 ESG 对房地产的影响"缩成"研究 ESG 对英国房地产的影响"。这只是把地理范围限定了，但研究问题的本质没变。你仍然没有说清楚"ESG 的哪个方面""影响的哪个维度"。</p>
+
+<p><strong>正确做法：</strong>不仅缩范围，还要缩变量。"ESG 披露质量如何影响英国上市 REIT 的加权平均资本成本"才是一个缩到位的问题。</p>
+
+<h3>错误二：缩到太小，找不到文献</h3>
+
+<p>有些学生一缩就缩到极端："2024 年 3 月到 6 月伦敦金丝雀码头写字楼的 ESG 合规情况"。这已经不是学术研究了，这是一份咨询报告。</p>
+
+<p><strong>判断标准：</strong>如果你在数据库里搜不到 10 篇以上相关文献，说明缩得太窄了。好的选题应该有足够的文献基础来建立你的 Literature Review。</p>
+
+<!-- CTA -->
+
+<div class="cta-box">
+<h3>不确定你的选题是否够聚焦？</h3>
+<p>用 AI 选题助手检验你的 Research Question：它会帮你判断选题大小、匹配 Research Gap、推荐合适的 Methodology。对话完全免费。</p>
+<a href="../index.html#chat" class="btn-primary">免费检验你的选题 &#8594;</a>
+</div>
+
+<!-- FAQ -->
+
+<h2>六、常见问题</h2>
+
+<div class="faq-item">
+<div class="faq-q">导师说 Proposal 选题太大，具体是什么意思？</div>
+<div class="faq-a">通常意味着你的研究范围太广，无法在一篇论文中完成。例如"研究 ESG 对房地产的影响"涵盖了太多变量、地区和时间段。导师希望你把题目缩小到一个具体的、可操作的研究问题，能在你的时间和资源范围内完成并得出有意义的结论。</div>
+</div>
+
+<div class="faq-item">
+<div class="faq-q">缩小选题会不会让我的 Proposal 显得不够有深度？</div>
+<div class="faq-a">恰恰相反。越聚焦的选题越容易做出深度。导师最怕的是"什么都想研究但什么都说不清楚"的 Proposal。一个小而精的选题远比一个大而空的选题更容易通过审批，也更容易拿到高分。</div>
+</div>
+
+<div class="faq-item">
+<div class="faq-q">三个缩小选题的方法可以同时使用吗？</div>
+<div class="faq-a">可以，而且建议组合使用。关键词层级法帮你理解领域结构，Limitations 反推法帮你找到前人留下的具体空间，文献交叉法帮你发现创新角度。三者结合能帮你找到既聚焦又有价值的选题。</div>
+</div>
+
+<div class="faq-item">
+<div class="faq-q">选题缩小之后，怎么判断是不是缩得太小了？</div>
+<div class="faq-a">用自查清单中的"文献可控"和"数据可得"两条检验。如果你在数据库里搜不到 10 篇以上相关文献，或者数据来源极其有限，说明可能缩得过窄。好选题的标准是"足够小到能回答，又足够大到有文献"。</div>
+</div>
+
+<!-- RELATED -->
+
+<h2>相关文章</h2>
+
+<div class="related-links">
+<a href="dissertation-topic-guide.html">&#8594; 英国硕士 Dissertation 选题避坑指南：从零开始找到可行方向</a>
+<a href="research-proposal-guide.html">&#8594; Research Proposal 怎么写？从零到提交的完整指南</a>
+<a href="research-gap-guide.html">&#8594; Research Gap 怎么找？五种类型详解</a>
+<a href="literature-review-guide.html">&#8594; Literature Review 怎么写？结构、方法和常见错误</a>
+<a href="methodology-guide.html">&#8594; Methodology 怎么选？定量、定性还是混合方法</a>
+<a href="phd-proposal-guide.html">&#8594; PhD 申请 Research Proposal 写作攻略</a>
+</div>
+
+</article>
+
+<footer>
+  &copy; 2026 论文搭子来了 &middot; AI Research Proposal 生成服务
+</footer>
+
+</body>
+</html>
