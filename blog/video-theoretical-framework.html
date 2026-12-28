@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8ND1FQ87FB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-8ND1FQ87FB');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Theoretical Framework到底是什么？一个比喻帮你秒懂 | 论文搭子来了</title>
+<meta name="description" content="Theoretical Framework就是你研究的思维镜头。同一个现象，用不同的理论去看，会看到完全不同的东西。TF的三个作用、硕士vs博士要求、三步选择法、三个常见错误，一次讲透。">
+<meta name="keywords" content="Theoretical Framework, 理论框架, dissertation, 论文写作, 留学生论文, 英国留学, 硕士论文, 博士申请, 研究方法, 信息不对称, 行为经济学">
+<link rel="canonical" href="https://proposalbro.com/blog/video-theoretical-framework.html" />
+<meta property="og:type" content="article">
+<meta property="og:title" content="Theoretical Framework到底是什么？一个比喻帮你秒懂">
+<meta property="og:description" content="思维镜头比喻、TF的三个作用、硕博要求区别、三步选择法、三个常见错误。">
+<meta property="og:url" content="https://proposalbro.com/blog/video-theoretical-framework.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&family=Noto+Sans+SC:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --bg: #0e1117; --bg2: #151b27; --bg3: #1c2333; --border: rgba(255,255,255,0.08); --border-hover: rgba(255,255,255,0.16); --text: #e2e4e9; --text-muted: #8891a8; --text-dim: #4f5870; --accent: #7eb8f7; --accent-dim: rgba(126,184,247,0.10); --accent-border: rgba(126,184,247,0.25); --gold: #c9a96e; --gold-dim: rgba(201,169,110,0.08); --red: #e85d5d; --green: #5dcc8b; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--bg); color: var(--text); font-family: 'Noto Sans SC', 'DM Sans', sans-serif; font-weight: 300; line-height: 1.85; -webkit-font-smoothing: antialiased; }
+  nav { position: sticky; top: 0; z-index: 100; background: rgba(14,17,23,0.92); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); padding: 0 2rem; display: flex; align-items: center; justify-content: space-between; height: 56px; }
+  .nav-logo { font-family: 'DM Serif Display', serif; font-size: 16px; color: var(--text); text-decoration: none; }
+  .nav-links { display: flex; gap: 1.5rem; list-style: none; }
+  .nav-links a { color: var(--text-muted); text-decoration: none; font-size: 13px; font-weight: 400; transition: color 0.2s; }
+  .nav-links a:hover { color: var(--text); }
+  .nav-cta { background: var(--accent); color: #071224 !important; padding: 6px 16px; border-radius: 6px; font-weight: 500 !important; font-size: 12px !important; }
+  article { max-width: 680px; margin: 0 auto; padding: 4rem 1.5rem 5rem; }
+  .article-label { font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.25rem; display: flex; align-items: center; gap: 8px; }
+  .article-label::before { content: ''; display: inline-block; width: 16px; height: 1px; background: var(--accent); }
+  article h1 { font-family: 'DM Serif Display', serif; font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.2; color: var(--text); margin-bottom: 1rem; letter-spacing: -0.01em; }
+  .article-meta { font-size: 13px; color: var(--text-dim); margin-bottom: 2.5rem; padding-bottom: 2rem; border-bottom: 1px solid var(--border); }
+  .video-wrapper { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 10px; margin-bottom: 2.5rem; background: var(--bg2); }
+  .video-wrapper iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; border-radius: 10px; }
+  article h2 { font-family: 'DM Serif Display', serif; font-size: 1.4rem; color: var(--text); margin: 3rem 0 1rem; line-height: 1.3; }
+  article h3 { font-size: 1.05rem; font-weight: 500; color: var(--text); margin: 2rem 0 0.75rem; }
+  article p { color: var(--text-muted); margin-bottom: 1.25rem; font-size: 15px; }
+  article strong { color: var(--text); font-weight: 500; }
+  article ul, article ol { color: var(--text-muted); margin-bottom: 1.25rem; padding-left: 1.5rem; font-size: 15px; }
+  article li { margin-bottom: 0.5rem; }
+  .callout { background: var(--bg2); border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0; padding: 1.25rem 1.5rem; margin: 1.5rem 0; }
+  .callout p { margin-bottom: 0.5rem; } .callout p:last-child { margin-bottom: 0; }
+  .callout-warn { border-left-color: var(--gold); }
+  .callout-red { border-left-color: var(--red); }
+  .step-card { background: var(--bg2); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; margin: 1.25rem 0; }
+  .step-card-head { display: flex; align-items: center; gap: 12px; margin-bottom: 0.75rem; }
+  .step-badge { background: var(--accent-dim); border: 1px solid var(--accent-border); color: var(--accent); font-size: 12px; font-weight: 500; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .step-card-head h3 { margin: 0; font-size: 15px; }
+  .step-card p { font-size: 14px; margin-bottom: 0.5rem; }
+  .gap-grid { display: flex; flex-direction: column; gap: 12px; margin: 1.5rem 0; }
+  .gap-item { background: var(--bg2); border: 1px solid var(--border); border-radius: 10px; padding: 1.25rem 1.5rem; }
+  .gap-item h4 { font-size: 15px; font-weight: 500; color: var(--accent); margin-bottom: 8px; }
+  .gap-item p { font-size: 14px; margin-bottom: 0.5rem; color: var(--text-muted); line-height: 1.7; }
+  .gap-item p:last-child { margin-bottom: 0; }
+  .do-dont { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 1.5rem 0; }
+  .do-box, .dont-box { border-radius: 10px; padding: 1.25rem; font-size: 14px; }
+  .do-box { background: rgba(93,204,139,0.06); border: 1px solid rgba(93,204,139,0.2); }
+  .do-box h4 { color: var(--green); font-size: 14px; font-weight: 500; margin-bottom: 8px; }
+  .dont-box { background: rgba(232,93,93,0.06); border: 1px solid rgba(232,93,93,0.2); }
+  .dont-box h4 { color: var(--red); font-size: 14px; font-weight: 500; margin-bottom: 8px; }
+  .do-box p, .dont-box p { font-size: 13px; color: var(--text-muted); margin-bottom: 0.4rem; }
+  .checklist { list-style: none; padding-left: 0; }
+  .checklist li { padding: 0.5rem 0; padding-left: 1.5rem; position: relative; font-size: 14px; color: var(--text-muted); }
+  .checklist li::before { content: '\2713'; position: absolute; left: 0; color: var(--green); font-weight: 500; }
+  .cta-box { background: var(--bg3); border: 1px solid var(--accent-border); border-radius: 12px; padding: 2rem; text-align: center; margin: 3rem 0; }
+  .cta-box h3 { font-family: 'DM Serif Display', serif; font-size: 1.3rem; margin-bottom: 0.5rem; color: var(--text); }
+  .cta-box p { font-size: 14px; color: var(--text-muted); margin-bottom: 1.25rem; }
+  .btn-primary { background: var(--accent); color: #071224; font-family: 'DM Sans', sans-serif; font-size: 14px; font-weight: 500; padding: 11px 24px; border-radius: 7px; border: none; cursor: pointer; text-decoration: none; display: inline-block; transition: opacity 0.2s; }
+  .btn-primary:hover { opacity: 0.88; }
+  .related-links { margin: 2rem 0; display: flex; flex-direction: column; gap: 8px; }
+  .related-links a { color: var(--accent); text-decoration: none; font-size: 14px; transition: opacity 0.2s; }
+  .related-links a:hover { opacity: 0.75; }
+  .related-links a::before { content: '\2192\00a0'; }
+  footer { border-top: 1px solid var(--border); padding: 2rem; text-align: center; font-size: 12px; color: var(--text-dim); }
+  @media (max-width: 600px) { nav { padding: 0 1rem; } .nav-links { display: none; } article { padding: 3rem 1.25rem 4rem; } .do-dont { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<nav>
+  <a href="/" class="nav-logo">论文搭子来了</a>
+  <ul class="nav-links">
+    <li><a href="/#how">如何使用</a></li>
+    <li><a href="/#pricing">定价</a></li>
+    <li><a href="/#chat" class="nav-cta">免费试用</a></li>
+  </ul>
+</nav>
+
+<article>
+  <div class="article-label">视频讲解</div>
+  <h1>Theoretical Framework到底是什么？一个比喻帮你秒懂</h1>
+  <div class="article-meta">论文Lab · Dissertation写作 · 2026年12月</div>
+
+  <div class="video-wrapper">
+    <iframe src="https://www.youtube.com/embed/xaF4jM1hJDU" title="Theoretical Framework到底是什么？一个比喻帮你秒懂" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+  </div>
+
+  <h2>思维镜头：一个比喻秒懂</h2>
+  <p>Theoretical Framework就是你研究的<strong>思维镜头</strong>。同样一个现象，用不同的理论去看，会看到完全不同的东西。</p>
+  <p>举一个具体的例子："为什么租户不愿意为绿色建筑支付溢价？"同一个问题，三种理论给出三种完全不同的解释：</p>
+
+  <div class="gap-grid">
+    <div class="gap-item">
+      <h4>信息不对称理论</h4>
+      <p>租户没有足够信息判断绿色价值。问题在于信息的缺失和分布不均。</p>
+    </div>
+    <div class="gap-item">
+      <h4>行为经济学</h4>
+      <p>租户短视，只看当期租金，忽略长期节能收益。问题在于决策偏差。</p>
+    </div>
+    <div class="gap-item">
+      <h4>社会规范理论</h4>
+      <p>周围人都不在意，租户也不在意。问题在于社会环境的影响。</p>
+    </div>
+  </div>
+
+  <div class="callout">
+    <p><strong>你选哪个理论，就是你的Theoretical Framework。</strong>它决定了你怎么看问题、测什么变量、怎么解释结果。选对了镜头，整个研究的逻辑就通了。</p>
+  </div>
+
+  <h2>Theoretical Framework做三件事</h2>
+
+  <div class="step-card">
+    <div class="step-card-head"><div class="step-badge">1</div><h3>解释你为什么这样看问题</h3></div>
+    <p>你不是随便选了一个RQ，而是基于某个理论框架，预测会有某种关系存在。理论框架给了你一个理由。</p>
+  </div>
+
+  <div class="step-card">
+    <div class="step-card-head"><div class="step-badge">2</div><h3>给你的研究设计提供依据</h3></div>
+    <p>你选择测量哪些变量、用什么方法分析，都应该从理论框架里推导出来。理论框架和研究设计之间必须有逻辑连接。</p>
+  </div>
+
+  <div class="step-card">
+    <div class="step-card-head"><div class="step-badge">3</div><h3>让你的发现有学术意义</h3></div>
+    <p>你的结论不只是"我发现了X"，而是"我的发现支持了某个理论"，或者"我的发现挑战了某个理论的某个假设"。这就是学术贡献。</p>
+  </div>
+
+  <h2>硕士和博士的要求有什么不同</h2>
+  <div class="do-dont">
+    <div class="do-box">
+      <h4>硕士：借用理论</h4>
+      <p>选一个现有的成熟理论，说清楚三件事：这个理论是什么、为什么适合你的研究、它如何指导你的研究设计。不需要原创，正确应用就够了。</p>
+    </div>
+    <div class="do-box">
+      <h4>博士：与理论对话</h4>
+      <p>不只是应用理论，还要和理论对话。你的发现能扩展、修正还是挑战这个理论？博士的学术贡献很多时候就体现在这里。</p>
+    </div>
+  </div>
+
+  <h2>三步选对你的理论框架</h2>
+
+  <div class="step-card">
+    <div class="step-card-head"><div class="step-badge">1</div><h3>从你的RQ出发</h3></div>
+    <p>你在研究什么关系？什么现象？哪个学科领域的理论在解释这类现象？先找到理论的"学科池"。</p>
+  </div>
+
+  <div class="step-card">
+    <div class="step-card-head"><div class="step-badge">2</div><h3>看你领域的经典文献</h3></div>
+    <p>同方向的高引用论文用了什么理论框架？不一定要用一样的，但这给你一个参考范围。</p>
+  </div>
+
+  <div class="step-card">
+    <div class="step-card-head"><div class="step-badge">3</div><h3>问自己一个问题</h3></div>
+    <p>"这个理论能解释我的研究问题吗？它预测我会发现什么？"能回答这个问题，理论框架就选对了。如果解释不了它和你的RQ有什么关系，那就说明选错了。</p>
+  </div>
+
+  <h2>三个最常见的错误</h2>
+  <div class="gap-grid">
+    <div class="gap-item">
+      <h4>错误一：写成文献综述</h4>
+      <p>堆了一堆理论介绍，但没说和你的研究有什么关系。这是最常见的问题。</p>
+    </div>
+    <div class="gap-item">
+      <h4>错误二：理论和研究设计脱节</h4>
+      <p>前面说用A理论，后面测量的变量和A理论完全没关系。镜头选了，但后面没用上。</p>
+    </div>
+    <div class="gap-item">
+      <h4>错误三：说不清楚为什么选它</h4>
+      <p>"因为这个理论很著名"不是理由。你需要说清楚这个理论如何解释你的研究问题。</p>
+    </div>
+  </div>
+
+  <div class="cta-box">
+    <h3>需要AI帮你匹配理论框架？</h3>
+    <p>输入你的Research Question，AI论文搭子帮你推荐合适的理论框架、分析适配性、搭建TF与研究设计的逻辑连接。</p>
+    <a href="https://plinthos.io/proposal-bro" class="btn-primary" target="_blank">免费试用 AI 论文搭子</a>
+  </div>
+
+  <div class="related-links">
+    <a href="/blog/video-literature-review.html">Literature Review不是读书笔记</a>
+    <a href="/blog/video-methodology.html">Methodology这章到底写什么？</a>
+    <a href="/blog/video-masters-vs-phd-gap.html">硕士vs博士找Gap的本质区别</a>
+    <a href="/blog/video-research-question.html">Research Question怎么写？</a>
+  </div>
+</article>
+
+<footer>&copy; 2026 论文搭子来了 &middot; AI Research Proposal 生成服务</footer>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Theoretical Framework到底是什么？一个比喻帮你秒懂","description":"思维镜头比喻、TF的三个作用、硕博要求区别、三步选择法、三个常见错误，一次讲透Theoretical Framework。","author":{"@type":"Organization","name":"论文搭子来了"},"datePublished":"2026-12-28","dateModified":"2026-12-28"}
+</script>
+</body>
+</html>

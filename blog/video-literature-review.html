@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8ND1FQ87FB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-8ND1FQ87FB');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Literature Review不是读书笔记！六个标准帮你写对 | 论文搭子来了</title>
+<meta name="description" content="Literature Review写成了流水账？整章读下来像读书报告？它的真正目的不是总结文献，而是证明你的研究为什么需要存在。六个关键特征、一个质量自测方法、和Theoretical Framework的区别。">
+<meta name="keywords" content="Literature Review, 文献综述, dissertation, 论文写作, 留学生论文, 英国留学, 硕士论文, 批判性分析, critical analysis, research gap, 毕业论文写作">
+<link rel="canonical" href="https://proposalbro.com/blog/video-literature-review.html" />
+<meta property="og:type" content="article">
+<meta property="og:title" content="Literature Review不是读书笔记！六个标准帮你写对">
+<meta property="og:description" content="Literature Review的真正目的、六个关键特征、一个质量自测方法、和Theoretical Framework的区别。">
+<meta property="og:url" content="https://proposalbro.com/blog/video-literature-review.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&family=Noto+Sans+SC:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --bg: #0e1117; --bg2: #151b27; --bg3: #1c2333; --border: rgba(255,255,255,0.08); --border-hover: rgba(255,255,255,0.16); --text: #e2e4e9; --text-muted: #8891a8; --text-dim: #4f5870; --accent: #7eb8f7; --accent-dim: rgba(126,184,247,0.10); --accent-border: rgba(126,184,247,0.25); --gold: #c9a96e; --gold-dim: rgba(201,169,110,0.08); --red: #e85d5d; --green: #5dcc8b; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--bg); color: var(--text); font-family: 'Noto Sans SC', 'DM Sans', sans-serif; font-weight: 300; line-height: 1.85; -webkit-font-smoothing: antialiased; }
+  nav { position: sticky; top: 0; z-index: 100; background: rgba(14,17,23,0.92); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); padding: 0 2rem; display: flex; align-items: center; justify-content: space-between; height: 56px; }
+  .nav-logo { font-family: 'DM Serif Display', serif; font-size: 16px; color: var(--text); text-decoration: none; }
+  .nav-links { display: flex; gap: 1.5rem; list-style: none; }
+  .nav-links a { color: var(--text-muted); text-decoration: none; font-size: 13px; font-weight: 400; transition: color 0.2s; }
+  .nav-links a:hover { color: var(--text); }
+  .nav-cta { background: var(--accent); color: #071224 !important; padding: 6px 16px; border-radius: 6px; font-weight: 500 !important; font-size: 12px !important; }
+  article { max-width: 680px; margin: 0 auto; padding: 4rem 1.5rem 5rem; }
+  .article-label { font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.25rem; display: flex; align-items: center; gap: 8px; }
+  .article-label::before { content: ''; display: inline-block; width: 16px; height: 1px; background: var(--accent); }
+  article h1 { font-family: 'DM Serif Display', serif; font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.2; color: var(--text); margin-bottom: 1rem; letter-spacing: -0.01em; }
+  .article-meta { font-size: 13px; color: var(--text-dim); margin-bottom: 2.5rem; padding-bottom: 2rem; border-bottom: 1px solid var(--border); }
+  .video-wrapper { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 10px; margin-bottom: 2.5rem; background: var(--bg2); }
+  .video-wrapper iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; border-radius: 10px; }
+  article h2 { font-family: 'DM Serif Display', serif; font-size: 1.4rem; color: var(--text); margin: 3rem 0 1rem; line-height: 1.3; }
+  article h3 { font-size: 1.05rem; font-weight: 500; color: var(--text); margin: 2rem 0 0.75rem; }
+  article p { color: var(--text-muted); margin-bottom: 1.25rem; font-size: 15px; }
+  article strong { color: var(--text); font-weight: 500; }
+  article ul, article ol { color: var(--text-muted); margin-bottom: 1.25rem; padding-left: 1.5rem; font-size: 15px; }
+  article li { margin-bottom: 0.5rem; }
+  .callout { background: var(--bg2); border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0; padding: 1.25rem 1.5rem; margin: 1.5rem 0; }
+  .callout p { margin-bottom: 0.5rem; } .callout p:last-child { margin-bottom: 0; }
+  .callout-warn { border-left-color: var(--gold); }
+  .callout-red { border-left-color: var(--red); }
+  .step-card { background: var(--bg2); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; margin: 1.25rem 0; }
+  .step-card-head { display: flex; align-items: center; gap: 12px; margin-bottom: 0.75rem; }
+  .step-badge { background: var(--accent-dim); border: 1px solid var(--accent-border); color: var(--accent); font-size: 12px; font-weight: 500; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .step-card-head h3 { margin: 0; font-size: 15px; }
+  .step-card p { font-size: 14px; margin-bottom: 0.5rem; }
+  .gap-grid { display: flex; flex-direction: column; gap: 12px; margin: 1.5rem 0; }
+  .gap-item { background: var(--bg2); border: 1px solid var(--border); border-radius: 10px; padding: 1.25rem 1.5rem; }
+  .gap-item h4 { font-size: 15px; font-weight: 500; color: var(--accent); margin-bottom: 8px; }
+  .gap-item p { font-size: 14px; margin-bottom: 0.5rem; color: var(--text-muted); line-height: 1.7; }
+  .gap-item p:last-child { margin-bottom: 0; }
+  .do-dont { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 1.5rem 0; }
+  .do-box, .dont-box { border-radius: 10px; padding: 1.25rem; font-size: 14px; }
+  .do-box { background: rgba(93,204,139,0.06); border: 1px solid rgba(93,204,139,0.2); }
+  .do-box h4 { color: var(--green); font-size: 14px; font-weight: 500; margin-bottom: 8px; }
+  .dont-box { background: rgba(232,93,93,0.06); border: 1px solid rgba(232,93,93,0.2); }
+  .dont-box h4 { color: var(--red); font-size: 14px; font-weight: 500; margin-bottom: 8px; }
+  .do-box p, .dont-box p { font-size: 13px; color: var(--text-muted); margin-bottom: 0.4rem; }
+  .checklist { list-style: none; padding-left: 0; }
+  .checklist li { padding: 0.5rem 0; padding-left: 1.5rem; position: relative; font-size: 14px; color: var(--text-muted); }
+  .checklist li::before { content: '\2713'; position: absolute; left: 0; color: var(--green); font-weight: 500; }
+  .cta-box { background: var(--bg3); border: 1px solid var(--accent-border); border-radius: 12px; padding: 2rem; text-align: center; margin: 3rem 0; }
+  .cta-box h3 { font-family: 'DM Serif Display', serif; font-size: 1.3rem; margin-bottom: 0.5rem; color: var(--text); }
+  .cta-box p { font-size: 14px; color: var(--text-muted); margin-bottom: 1.25rem; }
+  .btn-primary { background: var(--accent); color: #071224; font-family: 'DM Sans', sans-serif; font-size: 14px; font-weight: 500; padding: 11px 24px; border-radius: 7px; border: none; cursor: pointer; text-decoration: none; display: inline-block; transition: opacity 0.2s; }
+  .btn-primary:hover { opacity: 0.88; }
+  .related-links { margin: 2rem 0; display: flex; flex-direction: column; gap: 8px; }
+  .related-links a { color: var(--accent); text-decoration: none; font-size: 14px; transition: opacity 0.2s; }
+  .related-links a:hover { opacity: 0.75; }
+  .related-links a::before { content: '\2192\00a0'; }
+  footer { border-top: 1px solid var(--border); padding: 2rem; text-align: center; font-size: 12px; color: var(--text-dim); }
+  @media (max-width: 600px) { nav { padding: 0 1rem; } .nav-links { display: none; } article { padding: 3rem 1.25rem 4rem; } .do-dont { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<nav>
+  <a href="/" class="nav-logo">论文搭子来了</a>
+  <ul class="nav-links">
+    <li><a href="/#how">如何使用</a></li>
+    <li><a href="/#pricing">定价</a></li>
+    <li><a href="/#chat" class="nav-cta">免费试用</a></li>
+  </ul>
+</nav>
+
+<article>
+  <div class="article-label">视频讲解</div>
+  <h1>Literature Review不是读书笔记！六个标准帮你写对</h1>
+  <div class="article-meta">论文Lab · 论文写作 · 2026年12月</div>
+
+  <div class="video-wrapper">
+    <iframe src="https://www.youtube.com/embed/4spCtLRDu1o" title="Literature Review不是读书笔记！六个标准帮你写对" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+  </div>
+
+  <h2>Literature Review最常见的问题</h2>
+  <p>每年看学生的Literature Review，最常见的问题不是文献不够多，而是整章读下来像一份读书报告。"A说了X，B说了Y，C说了Z。"——这不是Literature Review，这是<strong>文献摘要合集</strong>。</p>
+  <div class="callout">
+    <p><strong>真正目的：</strong>通过分析和评价现有研究，<strong>证明你的研究为什么需要存在</strong>。读者看完你的Lit Review之后，应该自然而然得出一个结论："好，我明白了，这个领域还缺X，所以这个研究值得做。"</p>
+  </div>
+
+  <h2>六个关键特征</h2>
+
+  <div class="step-card">
+    <div class="step-card-head"><div class="step-badge">1</div><h3>要聚焦，不要大而全</h3></div>
+    <p>不需要把这个领域所有文章都引进来。只引和你的研究直接相关的文献，每一篇引用都要和你的研究有明确的逻辑关联。引了一篇论文但说不清楚它和你的研究有什么关系？那就不该引。</p>
+  </div>
+
+  <div class="step-card">
+    <div class="step-card-head"><div class="step-badge">2</div><h3>按主题组织，不按时间顺序</h3></div>
+    <p>不是"1990年A说了什么，2000年B说了什么"。而是围绕几个核心主题来组织。时间线叙述会让章节重复，读者也很难抓到重点。按主题组织，每个主题讲清楚一件事。</p>
+  </div>
+
+  <div class="step-card">
+    <div class="step-card-head"><div class="step-badge">3</div><h3>开头要有一段路线图</h3></div>
+    <p>不要上来就跳进第一篇文献。先写一段话告诉读者这章怎么组织的。比如："本章首先回顾X的研究现状，其次分析Y与Z之间关系的现有证据，最后指出现有研究在A方面的不足。"</p>
+  </div>
+
+  <div class="step-card">
+    <div class="step-card-head"><div class="step-badge">4</div><h3>要批判性，不只是描述</h3></div>
+    <p>这是最关键也最难做到的一点。不是"A发现了X"就结束了。而是"A发现了X，但这个研究的样本只覆盖了某个地区，因此其结论在其他情境下的适用性存疑。"你需要对引用的文献<strong>做出判断</strong>。</p>
+  </div>
+
+  <div class="step-card">
+    <div class="step-card-head"><div class="step-badge">5</div><h3>要定期小结</h3></div>
+    <p>每完成一个主题的回顾，用一两句话总结这个主题的核心发现，然后再过渡到下一个主题。不要一路写到最后才突然冒出一个总结。读者需要在每个阶段都知道你的分析走到哪里了。</p>
+  </div>
+
+  <div class="step-card">
+    <div class="step-card-head"><div class="step-badge">6</div><h3>结尾必须引出Research Gap</h3></div>
+    <p>这章的最后一段是最重要的一段。通过你整章对文献的分析，自然得出"现有研究在X方面存在不足"。这个Gap不是凭空出现的，是从你前面所有的分析中水到渠成得出的。</p>
+  </div>
+
+  <h2>一句话判断写没写好</h2>
+  <div class="callout callout-warn">
+    <p><strong>质量自测：</strong>读完整个Literature Review之后，你的Research Gap是不是感觉是"自然而然推导出来的"？如果是，你写对了。如果Gap感觉是突然冒出来的或者强行插入的，说明文献组织方式还需要调整。</p>
+  </div>
+
+  <h2>和Theoretical Framework的区别</h2>
+  <div class="do-dont">
+    <div class="do-box">
+      <h4>Literature Review</h4>
+      <p>告诉读者：这个领域研究到哪里了，还缺什么。回答的是"现状与缺口"。</p>
+    </div>
+    <div class="do-box">
+      <h4>Theoretical Framework</h4>
+      <p>告诉读者：你用什么镜头看这个问题。回答的是"视角与工具"。</p>
+    </div>
+  </div>
+  <p>很多人把两章内容混在一起写，导师看完会说"你的框架在哪里"。其实你写了，但藏在Literature Review里了。<strong>这两章要分开写，各有各的任务。</strong></p>
+
+  <h2>写前自检清单</h2>
+  <ul class="checklist">
+    <li>是否只引了和研究直接相关的文献？</li>
+    <li>是否按主题组织，而不是按时间顺序？</li>
+    <li>开头有没有一段路线图？</li>
+    <li>有没有对文献做出批判性分析？</li>
+    <li>每个主题之后有没有小结和过渡？</li>
+    <li>结尾的Research Gap是否自然而然推导出来的？</li>
+  </ul>
+
+  <div class="cta-box">
+    <h3>需要AI帮你梳理Literature Review结构？</h3>
+    <p>输入你的研究方向，AI论文搭子帮你识别核心主题、组织文献架构、定位Research Gap，让Lit Review的逻辑一目了然。</p>
+    <a href="https://plinthos.io/proposal-bro" class="btn-primary" target="_blank">免费试用 AI 论文搭子</a>
+  </div>
+
+  <div class="related-links">
+    <a href="/blog/video-theoretical-framework.html">Theoretical Framework到底是什么？</a>
+    <a href="/blog/video-introduction.html">Introduction怎么写？漏斗结构详解</a>
+    <a href="/blog/video-methodology.html">Methodology这章到底写什么？</a>
+    <a href="/blog/video-research-gap.html">Research Gap怎么找？</a>
+  </div>
+</article>
+
+<footer>&copy; 2026 论文搭子来了 &middot; AI Research Proposal 生成服务</footer>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Literature Review不是读书笔记！六个标准帮你写对","description":"Literature Review的真正目的、六个关键特征、一个质量自测方法、和Theoretical Framework的区别，帮你写出有逻辑的文献综述。","author":{"@type":"Organization","name":"论文搭子来了"},"datePublished":"2026-12-28","dateModified":"2026-12-28"}
+</script>
+</body>
+</html>
