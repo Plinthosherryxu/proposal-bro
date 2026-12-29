@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8ND1FQ87FB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-8ND1FQ87FB');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>理论框架用了2个理论？90%的人都写成了堆砌 | 论文搭子来了</title>
+<meta name="description" content="理论框架用了两个理论怎么写？不是把两篇理论介绍拼在一起，而是用三步写出融合逻辑：分别介绍并指出局限性、展示互补性、落地到研究设计。MSc和PhD论文Theoretical Framework双理论写法详解。">
+<meta name="keywords" content="理论框架, theoretical framework, 两个理论, 融合逻辑, 留学生论文, MSc dissertation, PhD thesis, 论文写作, 理论整合, 导师反馈, 框架图, dissertation writing">
+<link rel="canonical" href="https://proposalbro.com/blog/video-dual-theory-framework.html" />
+<meta property="og:type" content="article">
+<meta property="og:title" content="理论框架用了2个理论？90%的人都写成了堆砌">
+<meta property="og:description" content="三步写出双理论框架的融合逻辑，不再是两篇理论介绍拼在一起。">
+<meta property="og:url" content="https://proposalbro.com/blog/video-dual-theory-framework.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&family=Noto+Sans+SC:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --bg: #0e1117; --bg2: #151b27; --bg3: #1c2333; --border: rgba(255,255,255,0.08); --border-hover: rgba(255,255,255,0.16); --text: #e2e4e9; --text-muted: #8891a8; --text-dim: #4f5870; --accent: #7eb8f7; --accent-dim: rgba(126,184,247,0.10); --accent-border: rgba(126,184,247,0.25); --gold: #c9a96e; --gold-dim: rgba(201,169,110,0.08); --red: #e85d5d; --green: #5dcc8b; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--bg); color: var(--text); font-family: 'Noto Sans SC', 'DM Sans', sans-serif; font-weight: 300; line-height: 1.85; -webkit-font-smoothing: antialiased; }
+  nav { position: sticky; top: 0; z-index: 100; background: rgba(14,17,23,0.92); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); padding: 0 2rem; display: flex; align-items: center; justify-content: space-between; height: 56px; }
+  .nav-logo { font-family: 'DM Serif Display', serif; font-size: 16px; color: var(--text); text-decoration: none; }
+  .nav-links { display: flex; gap: 1.5rem; list-style: none; }
+  .nav-links a { color: var(--text-muted); text-decoration: none; font-size: 13px; font-weight: 400; transition: color 0.2s; }
+  .nav-links a:hover { color: var(--text); }
+  .nav-cta { background: var(--accent); color: #071224 !important; padding: 6px 16px; border-radius: 6px; font-weight: 500 !important; font-size: 12px !important; }
+  article { max-width: 680px; margin: 0 auto; padding: 4rem 1.5rem 5rem; }
+  .article-label { font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.25rem; display: flex; align-items: center; gap: 8px; }
+  .article-label::before { content: ''; display: inline-block; width: 16px; height: 1px; background: var(--accent); }
+  article h1 { font-family: 'DM Serif Display', serif; font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.2; color: var(--text); margin-bottom: 1rem; letter-spacing: -0.01em; }
+  .article-meta { font-size: 13px; color: var(--text-dim); margin-bottom: 2.5rem; padding-bottom: 2rem; border-bottom: 1px solid var(--border); }
+  .video-wrapper { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 10px; margin-bottom: 2.5rem; background: var(--bg2); }
+  .video-wrapper iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; border-radius: 10px; }
+  article h2 { font-family: 'DM Serif Display', serif; font-size: 1.4rem; color: var(--text); margin: 3rem 0 1rem; line-height: 1.3; }
+  article h3 { font-size: 1.05rem; font-weight: 500; color: var(--text); margin: 2rem 0 0.75rem; }
+  article p { color: var(--text-muted); margin-bottom: 1.25rem; font-size: 15px; }
+  article strong { color: var(--text); font-weight: 500; }
+  article ul, article ol { color: var(--text-muted); margin-bottom: 1.25rem; padding-left: 1.5rem; font-size: 15px; }
+  article li { margin-bottom: 0.5rem; }
+  .callout { background: var(--bg2); border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0; padding: 1.25rem 1.5rem; margin: 1.5rem 0; }
+  .callout p { margin-bottom: 0.5rem; } .callout p:last-child { margin-bottom: 0; }
+  .callout-warn { border-left-color: var(--gold); }
+  .callout-red { border-left-color: var(--red); }
+  .step-card { background: var(--bg2); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; margin: 1.25rem 0; }
+  .step-card-head { display: flex; align-items: center; gap: 12px; margin-bottom: 0.75rem; }
+  .step-badge { background: var(--accent-dim); border: 1px solid var(--accent-border); color: var(--accent); font-size: 12px; font-weight: 500; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .step-card-head h3 { margin: 0; font-size: 15px; }
+  .step-card p { font-size: 14px; margin-bottom: 0.5rem; }
+  .gap-grid { display: flex; flex-direction: column; gap: 12px; margin: 1.5rem 0; }
+  .gap-item { background: var(--bg2); border: 1px solid var(--border); border-radius: 10px; padding: 1.25rem 1.5rem; }
+  .gap-item h4 { font-size: 15px; font-weight: 500; color: var(--accent); margin-bottom: 8px; }
+  .gap-item p { font-size: 14px; margin-bottom: 0.5rem; color: var(--text-muted); line-height: 1.7; }
+  .gap-item p:last-child { margin-bottom: 0; }
+  .do-dont { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 1.5rem 0; }
+  .do-box, .dont-box { border-radius: 10px; padding: 1.25rem; font-size: 14px; }
+  .do-box { background: rgba(93,204,139,0.06); border: 1px solid rgba(93,204,139,0.2); }
+  .do-box h4 { color: var(--green); font-size: 14px; font-weight: 500; margin-bottom: 8px; }
+  .dont-box { background: rgba(232,93,93,0.06); border: 1px solid rgba(232,93,93,0.2); }
+  .dont-box h4 { color: var(--red); font-size: 14px; font-weight: 500; margin-bottom: 8px; }
+  .do-box p, .dont-box p { font-size: 13px; color: var(--text-muted); margin-bottom: 0.4rem; }
+  .checklist { list-style: none; padding-left: 0; }
+  .checklist li { padding: 0.5rem 0; padding-left: 1.5rem; position: relative; font-size: 14px; color: var(--text-muted); }
+  .checklist li::before { content: '\2713'; position: absolute; left: 0; color: var(--green); font-weight: 500; }
+  .cta-box { background: var(--bg3); border: 1px solid var(--accent-border); border-radius: 12px; padding: 2rem; text-align: center; margin: 3rem 0; }
+  .cta-box h3 { font-family: 'DM Serif Display', serif; font-size: 1.3rem; margin-bottom: 0.5rem; color: var(--text); }
+  .cta-box p { font-size: 14px; color: var(--text-muted); margin-bottom: 1.25rem; }
+  .btn-primary { background: var(--accent); color: #071224; font-family: 'DM Sans', sans-serif; font-size: 14px; font-weight: 500; padding: 11px 24px; border-radius: 7px; border: none; cursor: pointer; text-decoration: none; display: inline-block; transition: opacity 0.2s; }
+  .btn-primary:hover { opacity: 0.88; }
+  .related-links { margin: 2rem 0; display: flex; flex-direction: column; gap: 8px; }
+  .related-links a { color: var(--accent); text-decoration: none; font-size: 14px; transition: opacity 0.2s; }
+  .related-links a:hover { opacity: 0.75; }
+  .related-links a::before { content: '\2192\00a0'; }
+  footer { border-top: 1px solid var(--border); padding: 2rem; text-align: center; font-size: 12px; color: var(--text-dim); }
+  @media (max-width: 600px) { nav { padding: 0 1rem; } .nav-links { display: none; } article { padding: 3rem 1.25rem 4rem; } .do-dont { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<nav>
+  <a href="/" class="nav-logo">论文搭子来了</a>
+  <ul class="nav-links">
+    <li><a href="/#how">如何使用</a></li>
+    <li><a href="/#pricing">定价</a></li>
+    <li><a href="/#chat" class="nav-cta">免费试用</a></li>
+  </ul>
+</nav>
+
+<article>
+  <div class="article-label">视频讲解</div>
+  <h1>理论框架用了2个理论？90%的人都写成了堆砌</h1>
+  <div class="article-meta">论文Lab · 理论框架 · 2026年12月</div>
+
+  <div class="video-wrapper">
+    <iframe src="https://www.youtube.com/embed/M9Mmjgrnc7w" title="理论框架用了2个理论？90%的人都写成了堆砌" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+  </div>
+
+  <h2>堆砌 vs 框架</h2>
+  <p>理论框架里放了两个理论，导师看完说了一句：<strong>"看不出逻辑关系。"</strong>原因很简单：你写的不是框架，是两篇理论介绍拼在了一起。理论1介绍完，理论2介绍完，然后就没了。这叫堆砌，不叫框架。</p>
+  <p>三步，把两个理论写出真正的融合逻辑。</p>
+
+  <h2>三步融合法</h2>
+
+  <div class="step-card">
+    <div class="step-card-head"><div class="step-badge">1</div><h3>分别介绍，重点是局限性</h3></div>
+    <p>你确实需要分别介绍这两个理论，但不是把整个理论从头到尾讲一遍。你只需要说清楚三件事：</p>
+    <p><strong>核心主张</strong>是什么？用一两句话概括。<strong>通常用在什么情境下</strong>？以及最关键的：它在你的研究情境下有<strong>什么局限性</strong>。</p>
+    <p>这个"局限性"不是在贬低第一个理论，而是在为第二个理论的出场做铺垫。如果你的第一个理论什么都能解释，你就不需要第二个了。</p>
+  </div>
+
+  <div class="step-card">
+    <div class="step-card-head"><div class="step-badge">2</div><h3>展示互补性</h3></div>
+    <p>这段话是你整个理论框架<strong>最核心的内容</strong>。你需要回答三个问题：</p>
+    <ul>
+      <li>A理论的局限性具体在哪里？</li>
+      <li>B理论恰好在这个维度上提供了什么？</li>
+      <li>放在一起后，分析能力比只用一个理论时多了什么？</li>
+    </ul>
+  </div>
+
+  <div class="step-card">
+    <div class="step-card-head"><div class="step-badge">3</div><h3>融合逻辑落地到研究设计</h3></div>
+    <p>你需要说清楚：Theory A用来解释什么？Theory B用来解释什么？它们之间是什么关系？</p>
+    <p>三种常见关系：<strong>并列的</strong>（各自解释不同变量）、<strong>层级的</strong>（A解释宏观，B解释微观）、<strong>序列的</strong>（A解释第一阶段，B解释第二阶段）。</p>
+  </div>
+
+  <h2>举个例子</h2>
+  <div class="callout">
+    <p>研究房地产企业的ESG披露行为：<strong>制度理论</strong>解释了"为什么企业会做ESG披露"（外部制度压力），但没有解释"企业选择对谁披露、披露什么内容"。<strong>利益相关者理论</strong>恰好补上了这一块。两个理论放在一起，就能同时分析"动机"和"策略"两个层面。</p>
+  </div>
+
+  <h2>判断标准</h2>
+  <div class="callout callout-warn">
+    <p><strong>自检方法：</strong>如果把其中一个理论删掉，你的研究会不会受影响？如果不会，说明那个理论是多余的。如果会，说明你的融合逻辑是成立的。</p>
+  </div>
+  <p>最好画一张框架图：让导师一看就知道这两个理论在你的研究里各自承担什么角色、怎么配合。图不需要复杂，一个方框加箭头就行，关键是逻辑关系要清晰。</p>
+
+  <div class="cta-box">
+    <h3>想让AI帮你检查双理论框架的逻辑？</h3>
+    <p>输入你的两个理论和研究方向，AI论文搭子帮你判断融合逻辑是否成立、互补性是否充分。</p>
+    <a href="https://plinthos.io/proposal-bro" class="btn-primary" target="_blank">免费试用 AI 论文搭子</a>
+  </div>
+
+  <div class="related-links">
+    <a href="/blog/video-theoretical-framework.html">Theoretical Framework到底是什么？</a>
+    <a href="/blog/video-rq-not-circular.html">RQ和理论框架的关系你理解错了</a>
+    <a href="/blog/video-dissertation-checklist.html">硕士论文5份自检清单</a>
+    <a href="/blog/video-upgrade-research-gap.html">从地理Gap升级到理论Gap</a>
+  </div>
+</article>
+
+<footer>&copy; 2026 论文搭子来了 &middot; AI Research Proposal 生成服务</footer>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"理论框架用了2个理论？90%的人都写成了堆砌","description":"三步写出双理论框架的融合逻辑：分别介绍并指出局限性、展示互补性、落地到研究设计。MSc和PhD论文Theoretical Framework双理论写法详解。","author":{"@type":"Organization","name":"论文搭子来了"},"datePublished":"2026-12-29","dateModified":"2026-12-29"}
+</script>
+</body>
+</html>
